@@ -13,6 +13,7 @@ Anteproyecto Puerta del Caribe Corto / Puerta Caribbean Project
  4. Instalación de 25000 aerogeneradores para dotar de electricidad la zona
  5. Hacer realidad la Panamericana Atlántica desde Chile hasta Alaska pasando por las Antillas.
  
+![Presa Puente](https://drive.google.com/file/d/0B5FVAC4FFSY6UE5tWUhkME85YnpyV2J3cWtHTUdudEdoenVr/view?usp=sharing)
 
  Puerta Caribbean Project (Florida, Gulf of Mexico and Caribbean Sea)
  A natural and seismic barrier, made of rock riprap type; ranging from Venezuela to Florida:
